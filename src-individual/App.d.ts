@@ -144,6 +144,12 @@ declare class App {
      */
     setIdleDisabled(isDisabled: boolean): void
 
+    /**
+     * Open Drafts Settings.
+     * @category Utility
+     */
+    showSettings(): void
+    
     // LIVE ACTIVITIES
 
     /**

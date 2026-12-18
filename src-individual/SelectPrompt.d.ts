@@ -10,11 +10,13 @@ declare class SelectPromptItem {
 	
 	/**
 	 * The text to explain the item. Should be descriptive, user-facing value.
+	 * @category Display
 	 */
 	title: string
 	
 	/**
 	 * Optional subtitle text to display smaller below the title. Useful if options require greater levels of explanation to assist the selecting the correct option.
+	 * @category Display
 	 */
 	subtitle?: string
 	
@@ -23,6 +25,16 @@ declare class SelectPromptItem {
 	 * @category Display
 	 */
 	symbolName?: string
+	
+	/**
+	 * Create new instance.
+	 */
+	static create(id: string, title: string, subtitle?: string, symbolName?: string): SelectPromptItem
+	
+	/**
+	 * Create new instance.
+	 */
+	constructor()
 } 
 
 /**
@@ -83,7 +95,7 @@ declare class SelectPrompt {
 	/**
 	 * Create new instance.
 	 */
-	static create(): Prompt
+	static create(): SelectPrompt
 
 	/**
 	 * Create new instance.
